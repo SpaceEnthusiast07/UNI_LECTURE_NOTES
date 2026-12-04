@@ -125,62 +125,6 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Module Info.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Module Info"
-            }
-          },
-          {
-            "id": "f34551e9b0b76798",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 11/30.11.26 - Lecture 19 - Mock Exam Paper.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "30.11.26 - Lecture 19 - Mock Exam Paper"
-            }
-          },
-          {
-            "id": "19d9b9151ff66b1a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 11/01.12.26 - Lecture 19 - Software Security and AI.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "01.12.26 - Lecture 19 - Software Security and AI"
-            }
-          },
-          {
-            "id": "c91eec6b1c3ddb1a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Module Info.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Module Info"
-            }
-          },
-          {
-            "id": "eb95218aba6da135",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 11/02.12.26 - Lecture 19 - Remote Method Invocation 1.md",
                 "mode": "source",
                 "source": false
@@ -188,65 +132,9 @@
               "icon": "lucide-file",
               "title": "02.12.26 - Lecture 19 - Remote Method Invocation 1"
             }
-          },
-          {
-            "id": "d62c0e4bc03f8a00",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 10/26.11.26 - Lecture 18 - Database Backup and Recovery.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "26.11.26 - Lecture 18 - Database Backup and Recovery"
-            }
-          },
-          {
-            "id": "db93c39b4159e3d9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 11/02.12.26 - Lecture 19 - DB Security.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "02.12.26 - Lecture 19 - DB Security"
-            }
-          },
-          {
-            "id": "9ce0d1098123825b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 11/03.12.26 - Workshop 10 - AI Agent Security.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "03.12.26 - Workshop 10 - AI Agent Security"
-            }
-          },
-          {
-            "id": "5bbbb579858e84f2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 11/03.12.26 - Lecture 20 - Mock Exam Paper 2.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "03.12.26 - Lecture 20 - Mock Exam Paper 2"
-            }
           }
         ],
-        "currentTab": 16
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -422,27 +310,25 @@
   },
   "active": "be9037edc1ffeed9",
   "lastOpenFiles": [
-    "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 11/03.12.26 - Lecture 20 - Mock Exam Paper 2.md",
-    "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Module Info.md",
-    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Module Info.md",
-    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 11/03.12.26 - Workshop 10 - AI Agent Security.md",
-    "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 3/7.10.26 - lecture 5 - ER Model.md",
-    "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 11/02.12.26 - Lecture 19 - DB Security.md",
-    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 11/01.12.26 - Lecture 19 - Software Security and AI.md",
-    "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 10/26.11.26 - Lecture 18 - Database Backup and Recovery.md",
+    "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 11/04.12.26 - Lecture 20 - RMI 2.md",
     "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 11/02.12.26 - Lecture 19 - Remote Method Invocation 1.md",
+    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 11/01.12.26 - Lecture 20 - Vulnerability Disclosures.md",
+    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 11/03.12.26 - Workshop 10 - AI Agent Security.md",
+    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 11/01.12.26 - Lecture 19 - Software Security and AI.md",
+    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 11",
+    "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 11/02.12.26 - Lecture 19 - DB Security.md",
     "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 11",
     "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 11",
-    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 11/01.12.26 - Lecture 20 - Vulnerability Disclosures.md",
-    "BSc Comp Sci/Year 2/ECM2414 - Software Development/Module Info.md",
+    "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 11/30.11.26 - Lecture 19 - Mock Exam Paper.md",
+    "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 11/03.12.26 - Lecture 20 - Mock Exam Paper 2.md",
+    "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 11",
+    "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Module Info.md",
     "Attachments/Pasted image 20261201115445.png",
     "Attachments/Pasted image 20261201115435.png",
     "Attachments/Pasted image 20261201114316.png",
-    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 11",
-    "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 11/30.11.26 - Lecture 19 - Mock Exam Paper.md",
-    "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 11",
     "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 10/25.11.26 - Lecture 17 - Networking & Sockets in Java.md",
     "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 10/26.11.26 - Workshop - Software Supply Chain.md",
+    "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 10/26.11.26 - Lecture 18 - Database Backup and Recovery.md",
     "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 10/27.11.26 - Lecture 18 - Mock Exam.md",
     "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 10/27.11.26 - Workshop 8.md",
     "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 10/26.11.26 - Lecture 18 - Financial Contracts.md",
@@ -463,10 +349,12 @@
     "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 9/19.11.26 - Workshop 8.md",
     "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 9/17.11.26 - Lecture 15 & 16 - Secure Coding.md",
     "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 9",
+    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Module Info.md",
     "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 9/19.11.26 - Lecture 16 - Transaction Management.md",
     "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 9/18.11.26 - lecture 15 - Physical DB Design.md",
     "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 9/18.11.26 - Lecture 15 - Collections Framework.md",
     "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 9",
+    "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 9/19.11.26 - Lecture 16 - IO Monads.md",
     "Attachments/Pasted image 20261118101720.png"
   ]
 }
