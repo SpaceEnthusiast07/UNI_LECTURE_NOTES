@@ -246,21 +246,35 @@
             }
           },
           {
-            "id": "9da2061e4fb140ce",
+            "id": "2c6f274b84be1ec3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 12/07.12.26 - Lecture 21 - The Tomorrow World.md",
+                "file": "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 12/08.12.26 - Lecture 22 - Exam Revision.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "07.12.26 - Lecture 21 - The Tomorrow World"
+              "title": "08.12.26 - Lecture 22 - Exam Revision"
+            }
+          },
+          {
+            "id": "6bff0e9682c97018",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Module Info.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Module Info"
             }
           }
         ],
-        "currentTab": 17
+        "currentTab": 18
       }
     ],
     "direction": "vertical"
@@ -436,6 +450,9 @@
   },
   "active": "be9037edc1ffeed9",
   "lastOpenFiles": [
+    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 12/08.12.26 - Lecture 22 - Exam Revision.md",
+    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 12/08.12.26 - Lecture 21 - Viruses and Malware.md",
+    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 12",
     "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 12/07.12.26 - Lecture 21 - The Tomorrow World.md",
     "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 12",
     "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 11/04.12.26 - Lecture 20 - RMI 2.md",
@@ -477,10 +494,7 @@
     "Attachments/Pasted image 20261124180526.png",
     "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 10",
     "Attachments/Pasted image 20261124105157.png",
-    "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 10",
     "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 9/20.11.26 - Lecture 16 - Reflection.md",
-    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 9/19.11.26 - Workshop 8.md",
-    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 9/17.11.26 - Lecture 15 & 16 - Secure Coding.md",
     "Attachments/Pasted image 20261118101720.png"
   ]
 }
