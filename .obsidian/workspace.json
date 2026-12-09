@@ -272,9 +272,51 @@
               "icon": "lucide-file",
               "title": "Module Info"
             }
+          },
+          {
+            "id": "e3d15415ead185a2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BSc Comp Sci/Year 2/ECM2414 - Software Development/Module Info.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Module Info"
+            }
+          },
+          {
+            "id": "0cfead7cf61cf8c3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Module Info.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Module Info"
+            }
+          },
+          {
+            "id": "9e026af939e38d05",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 12/09.12.26 - Lecture 21 - Revision.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "09.12.26 - Lecture 21 - Revision"
+            }
           }
         ],
-        "currentTab": 18
+        "currentTab": 20
       }
     ],
     "direction": "vertical"
@@ -450,6 +492,14 @@
   },
   "active": "be9037edc1ffeed9",
   "lastOpenFiles": [
+    "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 12/09.12.26 - Lecture 21 - Revision.md",
+    "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Module Info.md",
+    "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 12",
+    "BSc Comp Sci/Year 2/ECM2414 - Software Development/Module Info.md",
+    "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 12/09.12.26 - Lecture 21.md",
+    "BSc Comp Sci/Year 2/ECM2414 - Software Development/Untitled",
+    "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 12",
+    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Module Info.md",
     "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 12/08.12.26 - Lecture 22 - Exam Revision.md",
     "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 12/08.12.26 - Lecture 21 - Viruses and Malware.md",
     "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 12",
@@ -460,7 +510,6 @@
     "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 12",
     "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 11/03.12.26 - Lecture 20 - Mock Exam Paper 2.md",
     "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Module Info.md",
-    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Module Info.md",
     "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 11/03.12.26 - Workshop 10 - AI Agent Security.md",
     "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 3/7.10.26 - lecture 5 - ER Model.md",
     "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 11/02.12.26 - Lecture 19 - DB Security.md",
@@ -470,7 +519,6 @@
     "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 11",
     "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 11",
     "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 11/01.12.26 - Lecture 20 - Vulnerability Disclosures.md",
-    "BSc Comp Sci/Year 2/ECM2414 - Software Development/Module Info.md",
     "Attachments/Pasted image 20261201115445.png",
     "Attachments/Pasted image 20261201115435.png",
     "Attachments/Pasted image 20261201114316.png",
@@ -486,15 +534,9 @@
     "Attachments/Pasted image 20261126142619.png",
     "Attachments/Pasted image 20261126141943.png",
     "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 10/24.11.26 - Lecture 17 & 18 - Security Testing.md",
-    "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 10/25.11.26 - Lecture 17 - Concurrency Control Protocols.md",
-    "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 10",
-    "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 10",
     "Attachments/Pasted image 20261125090652.png",
-    "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 10/23.11.26 - Lecture 17 - Parallelism.md",
     "Attachments/Pasted image 20261124180526.png",
-    "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 10",
     "Attachments/Pasted image 20261124105157.png",
-    "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 9/20.11.26 - Lecture 16 - Reflection.md",
     "Attachments/Pasted image 20261118101720.png"
   ]
 }
