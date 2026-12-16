@@ -42,3 +42,8 @@ Inheritance is an `IS-A` relationship - a `RubberDuck` *is a* `Duck` - and compo
 
 As you have seen through projects, coursework, and the book, composition gives us much more *flexibility*, and it lets you *change behaviour at runtime*, provided the class you are composing with implements the correct interface.
 
+
+#### Principle 4
+>[!Tip] Classes should be open for extension, but closed for modification.
+
+Your goal is to design classes so that they can easily be extended to incorporate new functionality without modifying the existing code.
