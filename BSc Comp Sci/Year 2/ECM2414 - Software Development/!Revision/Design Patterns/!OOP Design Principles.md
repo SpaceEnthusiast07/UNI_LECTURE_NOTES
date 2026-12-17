@@ -55,3 +55,5 @@ Your goal is to design classes so that they can easily be extended to incorporat
 This sounds very similar to principle 2: Program to an interface, not an implementation, and you would be right. However, this principle takes it a step further. It suggests that our high-level components shouldn't depend on our low-level components; rather, they should both depend on abstractions.
 
 In the pizza store example, the `PizzaStore` shouldn't depend on the concrete pizzas, but it should depend on a `Pizza` interface (an abstraction), which all concrete pizzas implement (depend on).
+
+Oh, and the term "inversion" means that you might have to invert the way you think about OO design.
