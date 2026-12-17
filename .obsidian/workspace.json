@@ -64,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -240,9 +240,15 @@
   },
   "active": "be9037edc1ffeed9",
   "lastOpenFiles": [
-    "BSc Comp Sci/Year 2/ECM2414 - Software Development/!Revision/Design Patterns/1. Strategy Pattern.md",
     "BSc Comp Sci/Year 2/ECM2414 - Software Development/!Revision/Design Patterns/2. Decorator Pattern.md",
     "BSc Comp Sci/Year 2/ECM2414 - Software Development/!Revision/Design Patterns/3. Factory Method Pattern.md",
+    "Attachments/Factory_Method_Pattern_Explanations 3.svg",
+    "Attachments/Factory_Method_Pattern_Explanations 2.svg",
+    "Attachments/Factory_Method_Pattern_Explanations 1.svg",
+    "Attachments/Factory_Method_Pattern_Explanations.svg",
+    "Attachments/Factory_Method_Pattern_Plain 1.svg",
+    "Attachments/Factory_Method_Pattern_Plain.svg",
+    "BSc Comp Sci/Year 2/ECM2414 - Software Development/!Revision/Design Patterns/1. Strategy Pattern.md",
     "BSc Comp Sci/Year 2/ECM2414 - Software Development/!Revision/Design Patterns/!OOP Design Principles.md",
     "Attachments/Decorator_Pattern_Diagram_Explanations.svg",
     "Attachments/Decorator_Pattern_Diagram_Plain.svg",
@@ -275,16 +281,9 @@
     "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 11",
     "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Module Info.md",
     "Attachments/Pasted image 20261201115445.png",
-    "Attachments/Pasted image 20261201115435.png",
-    "Attachments/Pasted image 20261201114316.png",
     "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 10/25.11.26 - Lecture 17 - Networking & Sockets in Java.md",
     "BSc Comp Sci/Year 2/ECM2426 - Network and Computer Security/Week 10/26.11.26 - Workshop - Software Supply Chain.md",
     "BSc Comp Sci/Year 2/ECM2419 - Database Theory and Design/Week 10/26.11.26 - Lecture 18 - Database Backup and Recovery.md",
-    "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 10/27.11.26 - Lecture 18 - Mock Exam.md",
-    "BSc Comp Sci/Year 2/COM2413 - Functional Programming/Week 10/27.11.26 - Workshop 8.md",
-    "Attachments/Pasted image 20261126144600.png",
-    "Attachments/Pasted image 20261126142619.png",
-    "Attachments/Pasted image 20261126141943.png",
-    "Attachments/Pasted image 20261125090652.png"
+    "BSc Comp Sci/Year 2/ECM2414 - Software Development/Week 10/27.11.26 - Lecture 18 - Mock Exam.md"
   ]
 }
